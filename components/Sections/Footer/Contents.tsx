@@ -15,7 +15,7 @@ export const Contents = () => {
 				Let’s connect to explore how my skills and experience
 				<br className="md:hidden" /> can support your goals.
 			</p>
-			<a href="mailto:yangrenzhengwork@gmail.com">
+			<a href="https://www.linkedin.com/in/yangrenzheng/">
 				<MagicButton
 					title="Let's get in touch"
 					icon={<FaLocationArrow />}
